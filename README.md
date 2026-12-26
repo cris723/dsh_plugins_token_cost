@@ -4,10 +4,10 @@
 
 ## 从 GitHub 安装
 
-仓库根目录就是 DSH 插件包：[cris723/dsh_plugins](https://github.com/cris723/dsh_plugins)。
+仓库根目录就是 DSH 插件包：[cris723/dsh_plugins_token_cost](https://github.com/cris723/dsh_plugins_token_cost)。
 
 1. 打开 DSH 的「插件」页，点「添加插件」→「安装第三方插件」。
-2. 在包名或 Git 地址输入框里填入 `https://github.com/cris723/dsh_plugins`（也可以填 `github:cris723/dsh_plugins`）。
+2. 在包名或 Git 地址输入框里填入 `https://github.com/cris723/dsh_plugins_token_cost`（也可以填 `github:cris723/dsh_plugins_token_cost`）。
 3. 保持启用并点「安装」。安装完成后，任意有模型用量的会话都会在输入框下方显示合并后的用量与费用胶囊。
 
 要求 DSH `^0.4.0-alpha.2`；仓库根目录的 `package.json` 已声明 `dsh.bundle.patch`，`index.js`、`client.js` 和 `cordis.patch.yml` 全部随仓库提供，不需要构建，也没有第三方运行时依赖。

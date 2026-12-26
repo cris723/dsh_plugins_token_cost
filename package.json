@@ -5,11 +5,11 @@
   "description": "大肥鱼会话 Token 与费用：在当前会话的输入框下方显示 Token 总量，并按 API 牌价估算已消耗金额。",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/cris723/dsh_plugins.git"
+    "url": "git+https://github.com/cris723/dsh_plugins_token_cost.git"
   },
-  "homepage": "https://github.com/cris723/dsh_plugins#readme",
+  "homepage": "https://github.com/cris723/dsh_plugins_token_cost#readme",
   "bugs": {
-    "url": "https://github.com/cris723/dsh_plugins/issues"
+    "url": "https://github.com/cris723/dsh_plugins_token_cost/issues"
   },
   "type": "module",
   "engines": {
