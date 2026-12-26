@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-dafeiyu-token-cost",
+  "version": "1.0.0",
+  "private": true,
+  "description": "大肥鱼会话 Token 与费用：在当前会话的输入框下方显示 Token 总量，并按 API 牌价估算已消耗金额。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cris723/dsh_plugins.git"
+  },
+  "homepage": "https://github.com/cris723/dsh_plugins#readme",
+  "bugs": {
+    "url": "https://github.com/cris723/dsh_plugins/issues"
+  },
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-alpha.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg"
+  ],
+  "scripts": {
+    "test": "node test/projection.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": ["@deepseek-ai/dsh-client-ui-conversation"]
+    }
+  }
+}

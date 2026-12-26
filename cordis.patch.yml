@@ -1,0 +1,4 @@
+- insert:
+    - id: dafeiyu-token-cost
+      name: '@local/dsh-dafeiyu-token-cost'
+      config: {}

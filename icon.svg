@@ -1,0 +1,16 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dafeiyu_token_cost_grad" x1="6" y1="11" x2="25" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#67C7FE"/>
+      <stop offset="1" stop-color="#3D72D4"/>
+    </linearGradient>
+  </defs>
+  <circle cx="23.8" cy="13.8" r="7.2" fill="#2EA79E"/>
+  <circle cx="23.8" cy="13.8" r="5.2" stroke="#FFFFFF" stroke-opacity="0.25" stroke-width="0.9"/>
+  <circle cx="15.6" cy="21" r="9.9" fill="url(#dafeiyu_token_cost_grad)"/>
+  <circle cx="15.6" cy="21" r="7.9" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="0.9"/>
+  <path d="M11.5 16.8L15.6 21.3L19.7 16.8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.6 21.3V27" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+  <path d="M12 22.6H19.2" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round"/>
+  <path d="M12.6 25H18.6" stroke="#FFFFFF" stroke-width="1.9" stroke-linecap="round"/>
+</svg>

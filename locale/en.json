@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Session tokens & cost",
+    "description": "Shows the current session's total token usage and an API-price estimate below the composer. Click the pill for input cache miss, cache hit, cache write, and output usage plus a per-model breakdown. Figures come from provider-reported usage in the full session log; the plugin makes no network requests. Built-in defaults use DeepSeek's official CNY price list checked on 2026-12-26 for deepseek-flash and deepseek-v4-pro, with Beijing-time peak and off-peak rates. Models without a configured price are marked explicitly and excluded from the amount; the estimate is not an actual bill. Prices, pricing mode, currency symbol, and holidays can be changed in the plugin configuration in the profile's cordis.patch.yml."
+  }
+}
